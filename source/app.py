@@ -1,0 +1,8 @@
+def add_todo(todos, item):
+    todos.append(item)
+    return todos
+
+if __name__ == "__main__":
+    todos = []
+    add_todo(todos, "Learn git")
+    print(todos)
