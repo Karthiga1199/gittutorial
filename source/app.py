@@ -4,5 +4,5 @@ def add_todo(todos, item):
 
 if __name__ == "__main__":
     todos = []
-    add_todo(todos, "Learn1commit2 git")
+    add_todo(todos, "Learn1commit233 git")
     print(todos)
